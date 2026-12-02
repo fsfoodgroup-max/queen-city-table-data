@@ -2616,7 +2616,7 @@
   "fails": 0
  },
  "primefish cellar": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -2628,14 +2628,14 @@
   "gone": "http 404"
  },
  "block and grinder": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "omakase experience by primefish": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
@@ -2649,7 +2649,7 @@
   "book": null
  },
  "fresh chef kitchen": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
@@ -2678,7 +2678,7 @@
   "book": null
  },
  "leroy fox cotswold": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
@@ -2731,7 +2731,7 @@
   "book": null
  },
  "eddies place": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -3281,11 +3281,11 @@
   "book": null
  },
  "bella ciao": {
-  "checked": "2026-11-28",
-  "fails": 7
+  "checked": "2026-12-02",
+  "fails": 8
  },
  "moa korean bbq and bar": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -3303,7 +3303,7 @@
   "fails": 11
  },
  "graduate uptown": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -3311,7 +3311,7 @@
   "gone": "notice"
  },
  "sonoma bistro": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -3325,7 +3325,7 @@
   "book": null
  },
  "energy cafe": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -3336,11 +3336,11 @@
   "fails": 11
  },
  "essex bar and bistro": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "coquette": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -3354,52 +3354,52 @@
   "book": null
  },
  "sukoshi": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "vapiano": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "trade and bar": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "mr charles chicken and fish": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "pokeatery": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "http 404"
  },
  "aria tuscan grill": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "redeye diner": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "room 112": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "sea grill and bar": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -3413,7 +3413,7 @@
   "book": null
  },
  "vida cantina": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -3438,7 +3438,7 @@
   "fails": 8
  },
  "fuji hibachi and teriyaki grill": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
@@ -3459,7 +3459,7 @@
   "book": null
  },
  "chima charlotte": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -4145,7 +4145,7 @@
   "gone": "domain gone"
  },
  "meeting house on providence": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -4159,7 +4159,7 @@
   "book": null
  },
  "stagioni": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
@@ -4202,20 +4202,20 @@
   "book": "resy"
  },
  "taipei express": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "88 china bistro": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "kitchen kocktails by kevin kelley": {
-  "checked": "2026-11-28",
-  "fails": 7
+  "checked": "2026-12-02",
+  "fails": 8
  },
  "ace no 3": {
   "checked": "2026-12-01",
@@ -4240,7 +4240,7 @@
   "gone": "taken over"
  },
  "1900 mexican grill and tequila bar": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
@@ -4254,19 +4254,19 @@
   "book": null
  },
  "tazikis mediterranean cafe": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "http 404"
  },
  "ru rus tacos and tequila": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "rockin rolls sushi": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
@@ -4308,8 +4308,8 @@
   "book": "resy"
  },
  "social bar and kitchen": {
-  "checked": "2026-11-28",
-  "fails": 4,
+  "checked": "2026-12-02",
+  "fails": 5,
   "delivery": false,
   "order": false,
   "book": null,
@@ -4337,26 +4337,26 @@
   "book": "opentable"
  },
  "kostas kitchen government center": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "china shuttle": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "nofo on elizabeth": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "fifth fork": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "sun burger vegan cuisine": {
@@ -4367,40 +4367,40 @@
   "book": null
  },
  "oph factory south": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "halal gyroman": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "http 404"
  },
  "roosters wood fired kitchen uptown": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "red salt": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": "opentable"
  },
  "qtavern": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "papa rossis": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -4408,14 +4408,14 @@
   "gone": "taken over"
  },
  "sea level nc": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "forchetta": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -4423,24 +4423,24 @@
   "temp": true
  },
  "dons": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "villa francesca": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "http 404"
  },
  "cpccs greenway": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "http 404"
  },
  "cuisine malaya": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "gone": "taken over"
  },
@@ -4452,31 +4452,31 @@
   "book": null
  },
  "customshop": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": "opentable"
  },
  "franchise food tech": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "soho bistro": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
-  "delivery": false,
-  "order": false,
+  "delivery": true,
+  "order": true,
   "book": null
  },
  "blue fork": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "sandwich max": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "white duck taco shop": {
@@ -4487,14 +4487,14 @@
   "book": null
  },
  "7th st ny deli": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "amina clt": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -4508,44 +4508,44 @@
   "book": null
  },
  "fig tree": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "warmack": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "intermezzo": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "whiskey warehouse": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "cajun queen": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": "opentable"
  },
  "cilantro kitchen": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "stomp chomp and roll": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -4559,65 +4559,65 @@
   "book": "opentable"
  },
  "thomas street tavern": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "el malo tacos": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "diamond": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "akahana asian bistro": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "mamas caribbean grill": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "plaza midwood": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "bistro la bon": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "http 404"
  },
  "johns country kitchen": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "moo and brew": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "fit kitchen plaza midwood": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -4625,8 +4625,8 @@
   "gone": "taken over"
  },
  "crisp charlotte": {
-  "checked": "2026-11-28",
-  "fails": 7
+  "checked": "2026-12-02",
+  "fails": 8
  },
  "que onda tacos tequila": {
   "checked": "2026-12-01",
@@ -4636,101 +4636,101 @@
   "book": null
  },
  "bang bang burgers": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "ho ho cherry house": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "cheats cheesesteaks": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "ooh la las": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "zada janes corner cafe": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "menya daruma": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": "resy"
  },
  "catalina kitchen and bar": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": "tock"
  },
  "fit kitchen meal prep": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "fenwicks": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "aix en provence": {
-  "checked": "2026-11-28",
-  "fails": 3,
+  "checked": "2026-12-02",
+  "fails": 4,
   "delivery": false,
   "order": false,
   "book": null,
   "gone": "domain gone"
  },
  "ginbu 401": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "yama izakaya": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "lupies cafe": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "east african cuisine eritrea": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "deejai thai": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "jackalopes restaurants": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -4738,49 +4738,49 @@
   "gone": "taken over"
  },
  "caswell station": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "bayou kitchen and bar": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "jasmine grill and kabab": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "morris east": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "pure pizza": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "abugida ethiopian cafe and": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "ajbani moroccan cuisine": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "grinning mule": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -4788,44 +4788,44 @@
   "gone": "taken over"
  },
  "soul central": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "euro grill and cafe": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "adamarys restaurante y pupuseria": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "soul kitchen": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "thien phu": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "red line club": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "vanloi chinese barbecue": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "deli st charlotte": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -4837,7 +4837,7 @@
   "fails": 7
  },
  "goodwurst co": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -4850,7 +4850,7 @@
   "gone": "domain gone"
  },
  "south 21 drive in": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "charlotte hibachi grill": {
@@ -4858,8 +4858,8 @@
   "fails": 0
  },
  "loving hut vegan": {
-  "checked": "2026-11-28",
-  "fails": 7
+  "checked": "2026-12-02",
+  "fails": 8
  },
  "sen mee noodle house": {
   "checked": "2026-11-29",
@@ -4869,7 +4869,7 @@
   "book": null
  },
  "red sea and bar": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "teal turnip": {
@@ -4880,13 +4880,13 @@
   "book": null
  },
  "imani fusion cafe": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "table 274": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "berries n bites": {
@@ -4897,28 +4897,28 @@
   "book": null
  },
  "soul rolls and wraps": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "shun lee palace": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
-  "delivery": true,
-  "order": true,
+  "delivery": false,
+  "order": false,
   "book": null
  },
  "koishi": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "vipizza cramerton": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "dolce osteria": {
@@ -4929,7 +4929,7 @@
   "book": null
  },
  "el pancho villa mexican bar and grill": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -4937,18 +4937,18 @@
   "gone": "taken over"
  },
  "terra mia italian ristorante and bar": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "top taste grill": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "mayworths public house": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -4959,14 +4959,14 @@
   "fails": 8
  },
  "groovy beast": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "hot shop grill": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -4974,7 +4974,7 @@
   "gone": "taken over"
  },
  "georgios": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -4986,131 +4986,131 @@
   "gone": "domain gone"
  },
  "station and bar": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "estias kouzina": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "johnny bs pizza": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "string bean": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "belmonts specialty foods": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "belmont food and beverage": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "nellies southern kitchen": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": "opentable"
  },
  "sake express": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "bottle tree": {
-  "checked": "2026-11-28",
-  "fails": 3,
+  "checked": "2026-12-02",
+  "fails": 4,
   "delivery": false,
   "order": false,
   "book": null,
   "gone": "domain gone"
  },
  "old stone steakhouse": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "taxco mexican grill": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "marrellis italian": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "two chicks sandwiches and scoops": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "lodge tavern and tap": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "pita wheel": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "joes touch of italy": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "ricos acai": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "peace n hominy q": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "http 404"
  },
  "captains cap": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "glenway premium pub": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "mep casual american cuisine": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -5118,43 +5118,43 @@
   "gone": "taken over"
  },
  "ritas family": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "jr cashs grill and bar at big water marina": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "whites": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "mount holly grill": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "sake express ii": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "rivers edge": {
-  "checked": "2026-11-28",
-  "fails": 7
+  "checked": "2026-12-02",
+  "fails": 8
  },
  "littlespoon eatery": {
   "checked": "2026-12-01",
@@ -5162,81 +5162,81 @@
   "gone": "domain gone"
  },
  "china two mt holly": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "pies and sides": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "http 404"
  },
  "papa sammys pizza": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "mr ds pizza palace": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "seafood boil nc": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "chicken bucket": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "vasileios italian kitchen": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "brightstar grill": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "holland": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "samvays wings and subs": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "jackbeagles mount holly": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "firehawk brewpub": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "woodshed steakhouse": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "tacos y tortas el gordo": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "kanpai denver": {
@@ -5244,25 +5244,25 @@
   "fails": 0
  },
  "boltons curbside cookery": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "one19 north main": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "little big horn": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "lowesville cafe": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "fresh chef cornelius": {
@@ -5273,7 +5273,7 @@
   "book": null
  },
  "hunan to go": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "chillfire bar and grill": {
@@ -5281,7 +5281,7 @@
   "fails": 0
  },
  "friendlys of stanley": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -5313,7 +5313,7 @@
   "book": null
  },
  "fox and hound": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "smoke and go bbq": {
@@ -5321,7 +5321,7 @@
   "fails": 0
  },
  "simonettis italian": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
@@ -5386,8 +5386,8 @@
   "book": null
  },
  "merts heart and soul": {
-  "checked": "2026-11-28",
-  "fails": 1,
+  "checked": "2026-12-02",
+  "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
@@ -5404,8 +5404,8 @@
   "fails": 7
  },
  "pizza peel and tap room": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "house of taipei": {
@@ -5424,11 +5424,11 @@
   "gone": "taken over"
  },
  "verde latin": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "sushi star": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "baobao authentic chinese cuisine": {
@@ -5439,19 +5439,19 @@
   "book": null
  },
  "vape house": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "tacos and tortilla factory": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "lancasters bbq and wings": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "taste of buffalo pizzeria": {
@@ -5462,13 +5462,13 @@
   "book": null
  },
  "salam pizza": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "kickstand burgers n bar": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "antico italian": {
@@ -5479,7 +5479,7 @@
   "book": null
  },
  "oakhill deli and grill": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -5493,7 +5493,7 @@
   "book": null
  },
  "audreys specialty cakes": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -5507,14 +5507,14 @@
   "book": null
  },
  "niyoshi ii": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "yoshis grill": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -5528,43 +5528,44 @@
   "book": null
  },
  "londas place": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "everest bistro": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "paparazzi clt": {
-  "checked": "2026-11-28",
-  "fails": 0,
+  "checked": "2026-12-02",
+  "fails": 1,
   "delivery": false,
   "order": false,
-  "book": null
+  "book": null,
+  "gone": "domain gone"
  },
  "bean vegan cuisine": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "hop feng kitchen": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "las pupusas deli": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "lagz and bar": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "kairu sushi and noodle bar": {
@@ -5575,34 +5576,34 @@
   "book": null
  },
  "e2m kitchen": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "fu shing": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "k and n bbq": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "ichiban sushi and hibachi": {
-  "checked": "2026-11-28",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "delivery": true,
   "order": true,
   "book": null,
   "gone": "http 404"
  },
  "fresh from grill": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "young kitchen": {
@@ -5610,19 +5611,19 @@
   "fails": 0
  },
  "rai lay asian bistro riverbend": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "nakato": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "http 404"
  },
  "mariahs taco spot": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -5641,33 +5642,33 @@
   "book": null
  },
  "south 21 family": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "http 404"
  },
  "romeo and juliet pizzeria": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "community table bistro": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "sammys neighborhood pub": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "three amigos mexican grill and cantina": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
@@ -5679,7 +5680,7 @@
   "gone": "http 404"
  },
  "project halo": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -5690,8 +5691,8 @@
   "fails": 7
  },
  "la villa 2": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "westend tavern": {
@@ -5727,7 +5728,7 @@
   "gone": "domain gone"
  },
  "shuffletown grill": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -5757,7 +5758,7 @@
   "gone": "domain gone"
  },
  "mad dash": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "meals by mariah": {
@@ -5784,7 +5785,7 @@
   "fails": 0
  },
  "spoons": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
@@ -5853,8 +5854,8 @@
   "fails": 0
  },
  "grits charlotte": {
-  "checked": "2026-11-28",
-  "fails": 7
+  "checked": "2026-12-02",
+  "fails": 8
  },
  "rocket pizza": {
   "checked": "2026-12-01",
@@ -5922,8 +5923,8 @@
   "gone": "domain gone"
  },
  "suruchis": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "bytes cafe": {
@@ -5946,8 +5947,8 @@
   "gone": "taken over"
  },
  "arpa": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "cedar street tavern": {
@@ -5985,7 +5986,7 @@
   "book": "opentable"
  },
  "mico": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -6003,11 +6004,11 @@
   "fails": 0
  },
  "stoke charlotte": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "skyview 22": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -6021,36 +6022,36 @@
   "book": null
  },
  "po boys low country seafood": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "feast at hom": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "seoul good": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "phils new york deli and tavern": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "pisco gastrolounge": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "church and union charlotte": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -6064,14 +6065,14 @@
   "book": null
  },
  "saku yakitori and sushi bar": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "204 north kitchen and cocktails": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -6083,7 +6084,7 @@
   "gone": "domain gone"
  },
  "cowbell burger and whiskey bar": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
@@ -6097,15 +6098,15 @@
   "book": null
  },
  "ri ra irish pub": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "tavolo": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "spaghett": {
@@ -6116,7 +6117,7 @@
   "book": "tock"
  },
  "cellar at duckworths": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -6130,7 +6131,7 @@
   "book": "opentable"
  },
  "serengeti kitchen": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -6144,14 +6145,14 @@
   "book": null
  },
  "sweet crunch": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "asbury": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
@@ -6162,7 +6163,7 @@
   "fails": 0
  },
  "spice charlotte": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -6195,7 +6196,7 @@
   "book": null
  },
  "geno ds pizza": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -6210,7 +6211,7 @@
   "fails": 7
  },
  "rii ra sandwich bar": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -6242,7 +6243,7 @@
   "book": null
  },
  "malabar": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -6326,14 +6327,14 @@
   "fails": 0
  },
  "matts chicago dog": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "sweet lews bbq": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -6373,7 +6374,7 @@
   "book": null
  },
  "bubbas barbecue": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -6387,22 +6388,22 @@
   "book": null
  },
  "edomae sushi and hibachi grill": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "north state bbq": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "shirley kitchen corner": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "kasthamandap kitchen": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
@@ -6414,7 +6415,7 @@
   "gone": "http 404"
  },
  "sunset soul food": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -6432,14 +6433,14 @@
   "fails": 0
  },
  "h bar social": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": "resy"
  },
  "hunter house": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
@@ -6460,13 +6461,14 @@
   "book": null
  },
  "roppongi sushi and bar": {
-  "checked": "2026-11-28",
-  "fails": 7,
+  "checked": "2026-12-02",
+  "fails": 8,
   "gone": "domain gone"
  },
  "pho ginseng": {
-  "checked": "2026-11-28",
-  "fails": 0
+  "checked": "2026-12-02",
+  "fails": 0,
+  "gone": "taken over"
  },
  "las meras tortas": {
   "checked": "2026-11-29",
@@ -6485,7 +6487,7 @@
   "book": null
  },
  "killingtons": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -6499,14 +6501,14 @@
   "book": null
  },
  "lotus bowl": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "fusion 108": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -6541,7 +6543,7 @@
   "book": null
  },
  "mamas pizza express nc": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -6622,7 +6624,7 @@
   "book": null
  },
  "wooden vine": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "derita dairy bar and grill": {
@@ -6713,7 +6715,7 @@
   "book": null
  },
  "smokehouse clt": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -6826,8 +6828,8 @@
   "book": null
  },
  "basil charleston sc": {
-  "checked": "2026-11-28",
-  "fails": 7
+  "checked": "2026-12-02",
+  "fails": 8
  },
  "soul gastrolounge": {
   "checked": "2026-11-29",
@@ -7179,7 +7181,7 @@
   "gone": "domain gone"
  },
  "thai house": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -7388,8 +7390,8 @@
   "book": null
  },
  "homestyle kitchn": {
-  "checked": "2026-11-28",
-  "fails": 7
+  "checked": "2026-12-02",
+  "fails": 8
  },
  "brooks sandwich house": {
   "checked": "2026-11-29",
@@ -9305,12 +9307,12 @@
   "book": null
  },
  "poke n ramen 360": {
-  "checked": "2026-11-27",
-  "fails": 6
+  "checked": "2026-12-02",
+  "fails": 7
  },
  "fresh off grill": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "http 404"
  },
  "nanas porch": {
@@ -9335,8 +9337,8 @@
   "book": null
  },
  "sticky fingers ribhouse bbq concord": {
-  "checked": "2026-11-27",
-  "fails": 6
+  "checked": "2026-12-02",
+  "fails": 7
  },
  "sofies steakhouse": {
   "checked": "2026-12-01",
@@ -9346,12 +9348,12 @@
   "book": null
  },
  "little dooey barbeque and blues": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "alino pizzeria": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
@@ -9365,26 +9367,26 @@
   "book": null
  },
  "milagros latin cuisine": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "saj mediterranean grill and cafe": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "nick and mike bar and grill": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "alpha omega grill and pizzeria": {
-  "checked": "2026-11-27",
-  "fails": 6
+  "checked": "2026-12-02",
+  "fails": 7
  },
  "tsunami japanese steakhouse and sushi bar": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "biryani pot indian grill and bar": {
@@ -9395,71 +9397,71 @@
   "book": null
  },
  "early waffle": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "http 404"
  },
  "motley crue": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "michael waltrip taproom": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "ab kabab": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "lodge wood fired grill": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "sushi queen sushi and grill": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "sunshines asian cuisine": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "chophouse 101": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "halal kitchen ink": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "cinco de mayo mexican grill": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "corner crust pizza and brew": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "town house ii": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "rocky river grille": {
-  "checked": "2026-11-27",
-  "fails": 1,
+  "checked": "2026-12-02",
+  "fails": 2,
   "delivery": false,
   "order": false,
   "book": null,
@@ -9473,37 +9475,37 @@
   "book": null
  },
  "blues bbq": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "what a burger": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "bonsai kitchen": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "lake todd fish camp": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "corner station deli": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "gateway to athens": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "fire mountain": {
@@ -9514,270 +9516,270 @@
   "book": null
  },
  "native burger": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "full moon oyster bar and seafood": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "rosarios pizza": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "el navegante": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "afton tavern": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "mikes village grill": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "nonnas italian": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "fast track": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "afton pub and pizza": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "l and l hawaiian grill": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "asian cafe": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "captains galley seafood": {
-  "checked": "2026-11-27",
-  "fails": 6
+  "checked": "2026-12-02",
+  "fails": 7
  },
  "cholas indian grill": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "royal dragon": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "red chillez indian cuisine": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "louis grille and family": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "johnny rogers bbq and burgers": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "sogo express": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "brooklyns pizzeria": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "mexitime mexican grill": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "44 mills kitchen and tap": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "chill dogs": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "ichi japanese express": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "west a street grill": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "o": {
-  "checked": "2026-11-27",
-  "fails": 6
+  "checked": "2026-12-02",
+  "fails": 7
  },
  "chong chin chinese": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "bubbas bunkhouse": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "harrisburg family house": {
-  "checked": "2026-11-27",
-  "fails": 1,
+  "checked": "2026-12-02",
+  "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "fish and fixins": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "la romas pizza": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "taco mobile": {
-  "checked": "2026-11-27",
-  "fails": 6
+  "checked": "2026-12-02",
+  "fails": 7
  },
  "sun sing express chinese food": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "fushing chinese": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "what a burger no 15": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "three monkeys tavern and grill": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "sunshine family": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "giannis trattoria": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "mochica chicken": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "fiesta mexicana grill": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "carolina grill company": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "havana carolina cafe": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "crack of dawn diner": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "depot deli": {
-  "checked": "2026-11-27",
-  "fails": 1,
+  "checked": "2026-12-02",
+  "fails": 2,
   "delivery": true,
   "order": true,
   "book": null,
   "gone": "http 404"
  },
  "fuji japanese steakhouse and sushi bar": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "lil papis international deli": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "lupitas bar and grill": {
-  "checked": "2026-11-27",
-  "fails": 6
+  "checked": "2026-12-02",
+  "fails": 7
  },
  "wayside family of stanfield": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "sogo": {
@@ -9786,265 +9788,266 @@
   "gone": "domain gone"
  },
  "wasabi cafe": {
-  "checked": "2026-11-27",
-  "fails": 1,
+  "checked": "2026-12-02",
+  "fails": 0,
   "delivery": false,
   "order": false,
-  "book": null
+  "book": null,
+  "gone": "taken over"
  },
  "crispys bar and grill": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "mykonos grill salisbury": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "yum yum shawarma falafel wings": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "latin american quetzal": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "chef thai and sushi bar": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "breakfastime": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "johnnys farmhouse": {
-  "checked": "2026-11-27",
-  "fails": 6
+  "checked": "2026-12-02",
+  "fails": 7
  },
  "hibachi pit": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "tacos el peladito": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "isabelas pizza": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "romanos pizza italian": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "supermercado lupitas": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "texas steakhouse and saloon": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "pier 51 seafood": {
-  "checked": "2026-11-27",
-  "fails": 1,
+  "checked": "2026-12-02",
+  "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "charros mexican": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "troutmans bar b q": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "sabaidee thai and sushi bar concord": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "loffredos ristorante": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "grill at 11 union": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "birritaco": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "not just franks": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "chez francois": {
-  "checked": "2026-11-27",
-  "fails": 6,
+  "checked": "2026-12-02",
+  "fails": 7,
   "gone": "domain gone"
  },
  "benny dacorsas": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "southern china": {
-  "checked": "2026-11-27",
-  "fails": 1,
+  "checked": "2026-12-02",
+  "fails": 2,
   "delivery": false,
   "order": false,
   "book": null,
   "gone": "domain gone"
  },
  "avenues": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "chopbox": {
-  "checked": "2026-11-27",
-  "fails": 6
+  "checked": "2026-12-02",
+  "fails": 7
  },
  "parkway house family on union street": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "southern prime smokehouse": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "hot box next level kitchen": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "amigo taqueria": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "el amigo mexican": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "senor agave mexican grill and bar": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "coachs neighborhood grill kannapolis": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "marcos pizza": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "a js": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "south 29 grill": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
-  "order": false,
+  "order": true,
   "book": null
  },
  "shortstops burgers and shakes kannapolis": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "cricketts place": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "towel city tavern": {
-  "checked": "2026-11-27",
-  "fails": 6
+  "checked": "2026-12-02",
+  "fails": 7
  },
  "havana carolina and bar": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": "opentable"
  },
  "flyin buffalo": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
-  "delivery": true,
-  "order": true,
+  "delivery": false,
+  "order": false,
   "book": null
  },
  "mayfair": {
@@ -10056,36 +10059,36 @@
   "fails": 7
  },
  "flaming chinese buffet": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "touchdown pizza": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
   "book": null
  },
  "e noodles asian bistro": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "dannys place concord": {
-  "checked": "2026-11-27",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "mustafas place": {
-  "checked": "2026-11-27",
-  "fails": 6
+  "checked": "2026-12-02",
+  "fails": 7
  },
  "liu lius asian bistro": {
   "checked": "2026-12-01",
@@ -10196,8 +10199,8 @@
   "fails": 4
  },
  "fujo uptown bistro": {
-  "checked": "2026-11-28",
-  "fails": 3,
+  "checked": "2026-12-02",
+  "fails": 4,
   "gone": "domain gone"
  },
  "italian pie": {
@@ -10222,8 +10225,8 @@
   "book": "resy"
  },
  "deltas": {
-  "checked": "2026-11-28",
-  "fails": 3,
+  "checked": "2026-12-02",
+  "fails": 4,
   "gone": "domain gone"
  },
  "carolina soda shoppe": {
@@ -10234,24 +10237,24 @@
   "book": null
  },
  "nc red": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "lavecchias seafood grille": {
-  "checked": "2026-11-28",
-  "fails": 3,
+  "checked": "2026-12-02",
+  "fails": 4,
   "gone": "domain gone"
  },
  "harvest moon grille": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
   "book": null
  },
  "shiraz grill": {
-  "checked": "2026-11-28",
-  "fails": 3,
+  "checked": "2026-12-02",
+  "fails": 4,
   "gone": "domain gone"
  },
  "tequila family mexican": {
@@ -10262,11 +10265,11 @@
   "book": null
  },
  "soul towne kitchen": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "big ben pub": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
@@ -10274,7 +10277,7 @@
   "temp": true
  },
  "charlotte nc fine dining": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": false,
@@ -10288,7 +10291,7 @@
   "book": null
  },
  "dim sum chinese": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "gone": "notice"
  },
@@ -10311,39 +10314,39 @@
   "fails": 0
  },
  "tungs chinese": {
-  "checked": "2026-11-28",
-  "fails": 3,
+  "checked": "2026-12-02",
+  "fails": 4,
   "gone": "domain gone"
  },
  "verde mexican nuevo latin fusion": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "roco": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "china express": {
-  "checked": "2026-11-28",
-  "fails": 3,
+  "checked": "2026-12-02",
+  "fails": 4,
   "gone": "http 404"
  },
  "blu basil": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "plato pronto": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": true,
   "order": true,
   "book": null
  },
  "chicken bee charlotte mountain island": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0
  },
  "dominics": {
@@ -10398,7 +10401,7 @@
   "gone": "domain gone"
  },
  "seven seas": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "gone": "taken over"
  },
@@ -10476,7 +10479,7 @@
   "gone": "domain gone"
  },
  "skillet southern bistro": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "fails": 0,
   "delivery": false,
   "order": true,
